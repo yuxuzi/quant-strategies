@@ -4,11 +4,11 @@ A firm's own strategies in one project: each a plain rule with its limits, check
 
 **This repository is a generated mirror, so please don't send changes here.** The source is
 `src/quant_app_factory/packs/quant-strategies` in
-[quant-agent-os](https://github.com/yuxuzi/quant-agent-os), at commit `9145fab6723fb9eea7417588dad4a733171d9d4b`.
+[quant-agent-os](https://github.com/yuxuzi/quant-agent-os), at commit `e8b375b79e10f4785f98d00733b21ad7232d67a8`.
 
 ```bash
-uvx pytemplate-uv@latest list-profiles -h yuxuzi/quant-strategies@v1.0.0
-uvx pytemplate-uv@latest create my-project -h yuxuzi/quant-strategies@v1.0.0 -p strategy-store -y
+uvx pytemplate-uv@latest list-profiles -h yuxuzi/quant-strategies@v1.0.1
+uvx pytemplate-uv@latest create my-project -h yuxuzi/quant-strategies@v1.0.1 -p strategy-store -y
 ```
 
 `-h` (pytemplate-uv 3.5 or later) reads the commit and digest the hub checked for this tag, and refuses the pack if anything changed.
