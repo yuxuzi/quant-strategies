@@ -7,8 +7,8 @@ from __future__ import annotations
 
 import numpy as np
 import pytest
+from quant_strategies import History, StrategyError
 from quant_toolbox.risk import euler_contributions
-from quant_toolbox.strategies import History, StrategyError
 
 from {{ package_name }}.strategies.minimum_variance import minimum_variance
 from {{ package_name }}.strategies.risk_parity import risk_parity
@@ -19,7 +19,7 @@ def _history(returns: np.ndarray) -> History:
     assets = tuple(f"A{i}" for i in range(returns.shape[1]))
     return History(
         returns=returns,
-        prices=np.cumprod(1.0 + returns, axis=0),
+        prices=np.cumprod(1.0 + returns, axis=0, dtype=np.float64),
         assets=assets,
         held=np.zeros(returns.shape[1]),
     )
